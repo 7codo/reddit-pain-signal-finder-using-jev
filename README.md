@@ -114,4 +114,4 @@ then `overall_score`, `confidence` and `category`.
 
 ## License
 
-MIT — add a `LICENSE` file if you publish this.
+You're Free to use it
